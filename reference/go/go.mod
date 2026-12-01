@@ -1,12 +1,12 @@
 module github.com/itsmingjie/inference-discovery/reference/go
 
-go 1.24.0
+go 1.26
 
 require (
 	github.com/brutella/dnssd v1.2.15-0.20260227152348-8c9d3cd68d00
 	github.com/grandcat/zeroconf v1.0.0
 	github.com/libp2p/go-netroute v0.4.0
-	github.com/tmaxmax/go-sse v0.11.0
+	github.com/tmaxmax/go-sse v0.12.0
 )
 
 require (
